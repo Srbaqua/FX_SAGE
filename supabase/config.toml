@@ -1,0 +1,4 @@
+project_id = "wogdgldfwbdlbjdcmjnr"
+
+[functions.fx-chat]
+verify_jwt = false

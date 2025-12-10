@@ -1,0 +1,16 @@
+{
+  "name": "fx-sage-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9",
+  "scripts": {
+    "lint": "pnpm -r lint",
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter frontend dev",
+    "dev:agent": "pnpm --filter agent dev",
+    "dev:contracts": "pnpm --filter contracts dev"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
+}
